@@ -58,3 +58,4 @@ http://localhost:8080/students
 
 ## Output from the browser
 
+![image](https://github.com/user-attachments/assets/28ec376a-a0f6-455a-937e-9a56437d3af1)
